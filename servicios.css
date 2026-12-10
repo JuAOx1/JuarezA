@@ -1,0 +1,124 @@
+/* Importar una fuente amigable de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+    --primario: #e63946;    /* Rojo picante */
+    --secundario: #ffb703;  /* Amarillo maíz */
+    --oscuro: #1d3557;      /* Azul profundo para texto */
+    --fondo: #fdf0d5;      /* Crema suave para el fondo */
+    --blanco: #ffffff;
+}
+
+body {
+    background-color: var(--fondo);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--oscuro);
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--primario);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    border-bottom: 4px solid var(--secundario);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* Tarjeta de cada Taco */
+.taco-card {
+    background: var(--blanco);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border-left: 8px solid var(--secundario);
+}
+
+.taco-card:hover {
+    transform: translateY(-10px);
+}
+
+.taco-card h2 {
+    color: var(--primario);
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.precio {
+    font-weight: bold;
+    color: #2a9d8f; /* Verde frescura */
+    font-size: 1.2rem;
+    display: block;
+    margin: 10px 0;
+}
+
+.descripcion {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Botón de orden */
+.btn-ordenar {
+    background-color: var(--primario);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.btn-ordenar:hover {
+    background-color: #c1121f;
+}
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px;
+}
+
+/* Diseño del botón */
+.btn-regresar {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #2c3e50; /* Fondo oscuro que resalta sobre el fondo crema */
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efecto al pasar el cursor encima */
+.btn-regresar:hover {
+    background-color: #1a252f;
+    transform: translateY(-2px);
+}
+
+/* Oculta el checkbox suelto del menú hamburguesa */
+.menu input[type="checkbox"] {
+    display: none;
+}

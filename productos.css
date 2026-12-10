@@ -1,0 +1,165 @@
+/* Variables para mantener consistencia */
+:root {
+    --rojo-mex: #ce2029;
+    --verde-mex: #006341;
+    --dorado: #f4a261;
+    --gris-suave: #f8f9fa;
+    --sombra: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-color: #faf3e0; /* Color papel Kraft claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: var(--rojo-mex);
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Contenedor principal de productos */
+.galeria-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tarjeta de Producto */
+.producto-item {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eee;
+}
+
+.producto-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Espacio para la imagen del producto */
+.producto-img {
+    width: 100%;
+    height: 200px;
+    background-color: #e9ecef;
+    background-image: url('https://via.placeholder.com/300x200?text=Imagen+Taco'); /* Placeholder */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Contenido de la tarjeta */
+.producto-info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.categoria-tag {
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: var(--verde-mex);
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.producto-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.producto-descripcion {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.producto-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 15px;
+}
+
+.precio-tag {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--verde-mex);
+}
+
+.badge-picante {
+    background: #ffe5e5;
+    color: #d00000;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+/* Botón flotante de compra */
+.btn-add {
+    background: var(--rojo-mex);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.btn-add:hover {
+    background: #a01a20;
+}
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px;
+}
+
+/* Diseño del botón */
+.btn-regresar {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #2c3e50; /* Fondo oscuro que resalta sobre el fondo crema */
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efecto al pasar el cursor encima */
+.btn-regresar:hover {
+    background-color: #1a252f;
+    transform: translateY(-2px);
+}
+
+/* Oculta el checkbox suelto del menú hamburguesa */
+.menu input[type="checkbox"] {
+    display: none;
+}
